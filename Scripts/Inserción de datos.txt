@@ -1,0 +1,74 @@
+/*usuario*/
+insert into usuario(user_id, alias, email, password, telefono)
+values(1, 'alex', 'alexB@gmail.com', '1234', '111111111');
+insert into usuario(user_id, alias, email, password, telefono)
+values(2, 'roberto', 'robertoG@gmail.com', '5678', '222222222');
+insert into usuario(user_id, alias, email, password, telefono)
+values(3, 'carla', 'carlaM@gmail.com', '9123', '333333333');
+insert into usuario(user_id, alias, email, password, telefono)
+values(4, 'marian', 'marianA@gmail.com', '4567', '444444444');
+insert into usuario(user_id, alias, email, password, telefono)
+values(5, 'carlos', 'carlosR@gmail.com', '8912', '555555555');
+
+/*grupo*/
+insert into grupo(grupo_id, fecha_creacion, nombre, user_id_creador) 
+values(1, '25-09-2024', 'Viaje a Cuba', 1);
+
+/*participante*/
+insert into participante(participante_id, alias, grupo_id)
+values(1, 'alex', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(2, 'roberto', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(3, 'carla', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(4, 'Marian', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(5, 'Carlos', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(6, 'Helen', 1);
+insert into participante(participante_id, alias, grupo_id)
+values(7, 'Pedro', 1);
+
+
+/*gasto*/
+insert into gasto(gasto_id, fecha, descripcion, importe_total, participante_id_pagador)
+values(1, '25-09-2024', 'pasajes', 450, 4);
+insert into gasto(gasto_id, fecha, descripcion, importe_total, participante_id_pagador)
+values(2, '26-09-2024', 'bebida', 50, 2);
+insert into gasto(gasto_id, fecha, descripcion, importe_total, participante_id_pagador)
+values(3, '26-09-2024', 'comida', 70, 1);
+
+/*distribucion_gasto*/
+
+/*pasaje*/
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(1, 80, 1, 1);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(2, 80, 4, 1);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(3, 80, 5, 1);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(4, 80, 6, 1);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(5, 80, 7, 1);
+
+/*bebida*/
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(6, 15, 2, 2);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(7, 15, 3, 2);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(8, 20, 4, 2);
+
+/*comida*/
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(9, 17, 3, 3);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(10, 15, 4, 3);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(11, 13, 5, 3);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(12, 12, 6, 3);
+insert into distribucion_gasto(distribucion_id, cantidad_debida, participante_id, gasto_id)
+values(13, 13, 7, 3);

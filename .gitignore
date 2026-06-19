@@ -1,0 +1,18 @@
+# Android
+Cliente_Comunicaciones/.idea/
+Cliente_Comunicaciones/.gradle/
+Cliente_Comunicaciones/local.properties
+Cliente_Comunicaciones/**/build/
+Cliente_Comunicaciones/**/*.iml
+Cliente_Comunicaciones/.cxx/
+Cliente_Comunicaciones/captures/
+
+# Java / Maven (servidor)
+Servidor_Comunicaciones/target/
+Servidor_Comunicaciones/logs/
+Servidor_Comunicaciones/config.properties
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log
